@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Academic profile and research of Dr Viet Tho Le, a media and communication scholar.">
+<meta name="theme-color" content="#112a29">
+<title>Viet Tho Le | Academic website</title>
+<style>
+:root{color-scheme:light;--paper:#f9f7eb;--ink:#233d4d;--muted:#496272;--line:#d4d9d7;--accent:#446a82;--white:#fffdf6;--title:#4d758c;--serif:Georgia,"Times New Roman",serif;--sans:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.65 var(--sans)}
+h1,h2,h3,p,figure{margin:0}
+a{color:inherit;text-underline-offset:.25em}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid #426d87;outline-offset:5px}
+[hidden]{display:none!important}
+.wrap{width:min(1180px,calc(100% - 112px));margin-inline:auto}
+.skip{position:absolute;z-index:5;top:12px;left:12px;padding:10px 16px;color:var(--white);background:var(--ink);transform:translateY(-150%)}
+.skip:focus{transform:translateY(0)}
+header,.cover{background:#112a29;color:#f7f4e9}
+header .wrap{min-height:77px;display:flex;justify-content:space-between;align-items:center;gap:24px;border-bottom:1px solid #49615a}
+.brand{font:700 .9rem/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;text-decoration:none}
+header nav{display:flex;flex-wrap:wrap;gap:4px clamp(12px,1.9vw,28px);font-size:.84rem;font-weight:600}
+header nav a{text-decoration:none;padding-block:10px;color:#d4dfd7}
+header nav a:hover,header nav a[aria-current]{color:#fffaf1;text-decoration:underline;text-decoration-color:#d8c39b;text-decoration-thickness:1px;text-underline-offset:.55em}
+header :focus-visible,.cover :focus-visible{outline-color:#e5cda2}
+.text-link:hover{color:var(--ink);text-decoration:underline}
+.cover{background:linear-gradient(115deg,#112a29 17%,#152f2b 65%,#1c362d)}
+.hero{
+  display:grid;
+  grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);
+  align-items:center;
+  gap:clamp(40px,7vw,104px);
+  padding-block:clamp(38px,5vw,74px);
+}
+.hero-heading{min-width:0}
+h1,h2{font-family:var(--serif);line-height:1.04;letter-spacing:-.05em}
+h1{
+  font-size:clamp(4rem,7.65vw,7.25rem);
+  font-weight:400;
+  line-height:1.04;
+  letter-spacing:-.058em;
+}
+.hero-degree{
+  margin-top:26px;
+  max-width:34ch;
+  color:#d5e2d9;
+  font-size:clamp(1.04rem,1.55vw,1.26rem);
+  line-height:1.5;
+}
+.hero-profile{
+  margin-top:clamp(26px,3.4vw,46px);
+  padding-left:18px;
+  border-left:1px solid #d8c39b;
+  color:#d5e2d9;
+  font-size:.94rem;
+  line-height:1.55;
+}
+.hero-profile span{display:block}
+.hero-profile strong{color:#f7f4e9;font-weight:650}
+.actions{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:10px 22px;
+  margin-top:clamp(25px,3vw,40px);
+}
+.primary,.secondary{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--accent);border-radius:5px;padding:12px 17px;min-height:48px;background:var(--accent);color:var(--white);text-decoration:none;font-weight:700;font-size:.88rem}
+.primary:hover{background:var(--ink);border-color:var(--ink)}
+.secondary{background:transparent;color:var(--accent)}
+.secondary:hover{background:#e6ebe7}
+.actions .primary{border-color:#e5cda2;border-radius:2px;background:#e5cda2;color:#182b24}
+.actions .primary:hover{border-color:#f2e0bb;background:#f2e0bb}
+.actions .secondary{border-color:transparent;padding-inline:3px;color:#f7f4e9;text-decoration:underline;text-decoration-color:#c0ae8a}
+.actions .secondary:hover{background:transparent;text-decoration-color:currentColor}
+.hero-figure{
+  width:100%;
+  max-width:500px;
+  justify-self:end;
+  border:1px solid #a99c7d;
+  padding:8px;
+}
+.portrait-crop{overflow:hidden;aspect-ratio:4/5;background:#223a2e}
+.portrait-crop img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 47%;transform:scaleX(-1)}
+.work-meta{font-size:.93rem;font-weight:650}
+.item>div{margin:0 52px 23px 0;color:var(--muted);max-width:60ch}
+.item>div p+p{margin-top:8px}
+.item>div a{display:inline-block;margin-top:9px;color:var(--ink);font-weight:700}
+.contact-card{font-style:normal;border-top:1px solid #718087;border-bottom:1px solid #718087;padding:16px 0 19px}
+.contact-card strong{font-size:1.15rem}
+.contact-links{display:grid;gap:8px;margin:10px 0 0}
+.contact-links>div{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:13px}
+.contact-links dt{width:6rem}
+.contact-links dd{color:#e1ded5;overflow-wrap:anywhere}
+.contact-message{display:grid;gap:10px;margin-top:22px}
+.contact-message label{font-weight:700}
+.contact-message textarea{display:block;width:100%;min-height:7rem;resize:vertical;border:1px solid #a2b3b8;border-radius:5px;padding:10px 12px;background:var(--white);color:var(--ink);font:inherit}
+.contact-message p{color:#e1ded5;font-size:.9rem;max-width:48ch}
+.contact-message button{justify-self:start;border:1px solid transparent;border-radius:5px;padding:10px 16px;min-height:44px;background:#e3ebe8;color:var(--ink);font-weight:700}
+.contact-message button:hover{background:#d4e2df}
+.contact-message :focus-visible,.contact-sms-fallback :focus-visible{outline-color:var(--white)}
+.contact-sms-fallback{margin-top:18px}
+section[id]{scroll-margin-top:24px}
+.about{border-top:1px solid var(--line);padding-block:72px}
+.split{display:grid;grid-template-columns:1fr 1.15fr;gap:40px;align-items:start}
+h2{font-weight:400;font-size:clamp(2.65rem,5vw,4.9rem);margin-top:10px}
+.section-intro{margin-top:14px;max-width:48ch;color:var(--muted)}
+.facts{margin:0}
+.facts>div{display:grid;grid-template-columns:minmax(7rem,.85fr) 1.15fr;gap:16px;padding:17px 0;border-bottom:1px solid var(--line)}
+.facts>div:first-child{border-top:1px solid var(--line)}
+dt{font-weight:700}
+dd{margin:0;color:var(--muted)}
+.work{background:#eaf0ed;padding-block:74px 86px}
+.work-preview-heading{display:flex;justify-content:space-between;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:23px}
+.cards{border-top:1px solid #c2cecd}
+.item{border-bottom:1px solid #c2cecd}
+.item summary{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 18px;align-items:center;padding:21px 0;cursor:pointer;list-style:none}
+.item summary h3,.item summary .type{grid-column:1;overflow-wrap:anywhere}
+.item summary .toggle{grid-column:2;grid-row:1/3}
+summary::-webkit-details-marker{display:none}
+.item summary:hover h3{color:var(--accent)}
+.type{font-size:.88rem;color:var(--accent);font-weight:700}
+h3{font:400 clamp(1.28rem,2.35vw,1.8rem)/1.23 var(--serif)}
+.toggle{display:grid;place-items:center;width:36px;height:36px;border:1px solid #9b9f98;border-radius:50%;font-size:1.3rem;line-height:1}
+.toggle::before{content:"+"}
+details[open] .toggle::before{content:"−"}
+.contact{padding-block:70px;background:var(--ink);color:var(--white)}
+.contact .section-intro{color:#e1ded5}
+footer{background:var(--ink);color:#e1ded5;font-size:.875rem}
+footer .wrap{border-top:1px solid #718087;padding-block:20px;display:flex;justify-content:space-between;gap:12px}
+@media(min-width:1001px){
+  .hero{padding-block:clamp(38px,6svh,74px)}
+  .hero-figure{max-width:clamp(360px,calc(80svh - 138px),500px)}
+}
+@media(max-width:1000px){.wrap{width:calc(100% - 64px)}}
+@media(max-width:900px){
+.wrap{width:calc(100% - 40px)}
+header .wrap{min-height:0;flex-direction:column;align-items:flex-start;gap:8px;padding-block:17px 8px}
+header nav{gap:0 16px}
+}
+@media(min-width:761px) and (max-width:1000px){
+  h1{font-size:clamp(3.25rem,7.4vw,5.3rem)}
+  .hero{gap:clamp(26px,5vw,48px)}
+}
+@media(max-width:760px){
+  .hero{grid-template-columns:minmax(0,1fr);gap:28px;padding-block:36px 32px}
+  h1{font-size:clamp(2.75rem,11.4vw,5.25rem)}
+  .hero-degree{margin-top:16px}
+  .hero-profile{margin-top:23px}
+  .actions{margin-top:22px}
+  .hero-figure{justify-self:start;max-width:480px;padding:6px}
+}
+@media(max-width:680px){
+.split{grid-template-columns:1fr;gap:26px}
+.about,.work,.contact{padding-block:44px}
+.item summary{column-gap:12px;padding-block:16px}
+.item>div{margin:0 22px 19px 0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<link rel="stylesheet" href="site-language.css">
+<link rel="alternate" hreflang="vi" href="index.html">
+<link rel="alternate" hreflang="en" href="en.html">
+</head>
+<body id="dau-trang">
+<a class="skip" href="#noi-dung">Skip to content</a>
+<header>
+  <div class="wrap site-header">
+    <a class="brand" href="#dau-trang">Viet Tho Le</a>
+    <nav aria-label="Main navigation">
+      <a href="#dau-trang" aria-current="page">Home</a>
+      <a href="#gioi-thieu">About</a>
+      <a href="en-cong-trinh.html">Research</a>
+      <a href="en-van-hoa.html">Culture &amp; Life</a>
+      <a href="en-cv.html">CV</a>
+      <a href="#lien-he">Contact</a>
+    </nav>
+    <div class="language-switch" role="group" aria-label="Language">
+      <a href="index.html" hreflang="vi" lang="vi" aria-label="Tiếng Việt">VI</a>
+      <a href="en.html" hreflang="en" lang="en" aria-label="English" aria-current="page">EN</a>
+    </div>
+  </div>
+</header>
+<main id="noi-dung">
+  <section class="cover" aria-labelledby="hero-name">
+    <div class="hero wrap">
+      <div class="hero-heading">
+        <h1 id="hero-name">Viet Tho Le</h1>
+        <p class="hero-degree" lang="en">PhD in Communications, Media Studies and Journalism</p>
+        <p class="hero-profile">
+          <strong>Vice Dean, Faculty of Creative Communications</strong>
+          <span>Nguyen Tat Thanh University</span>
+        </p>
+        <div class="actions">
+          <a class="primary" href="#cong-trinh">Explore research</a>
+          <a class="secondary" href="en-van-hoa.html">Read articles</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <div class="portrait-crop">
+          <img src="le-viet-tho-chan-dung-vuon.jpg" alt="Portrait of Viet Tho Le in a garden" fetchpriority="high" width="1051" height="1496">
+        </div>
+      </figure>
+    </div>
+  </section>
+  <section class="wrap about split" id="gioi-thieu" aria-labelledby="about-title">
+    <div>
+      <h2 id="about-title">About</h2>
+      <p class="section-intro" lang="en">Media and Communication scholar, senior journalist, and academic leader with more than 20 years of experience across Vietnam and international media systems, including the BBC, ABC and SBS. Research expertise spans AI ethics, generative AI, media governance, platform regulation, digital citizenship, influencer politics, public trust, and communication in the Asia-Pacific.</p>
+    </div>
+    <dl class="facts">
+      <div><dt>PhD</dt><dd>Communications, Media Studies and Journalism, Edith Cowan University (2020)</dd></div>
+      <div><dt>MA</dt><dd>Organisational and Professional Communications, Victoria University (2015)</dd></div>
+      <div><dt>BA</dt><dd>Journalism, Academy of Journalism and Communications (1999)</dd></div>
+    </dl>
+  </section>
+  <section class="work" id="cong-trinh" aria-labelledby="work-title">
+    <div class="wrap">
+      <div class="work-preview-heading">
+        <h2 id="work-title">Research</h2>
+        <a class="secondary" href="en-cong-trinh.html">View all research</a>
+      </div>
+      <div class="cards">
+        <details class="item" data-type="book">
+          <summary><h3 lang="en">Social Media and Political Participation in Vietnam: Disrupting Journalism in the Virtual Public Sphere</h3><span class="type">2024 · Book · Springer Nature</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div lang="en">
+            <p class="work-meta">Le, V. T., Ly-Le, T. M., &amp; Ha, L.</p>
+            <p>Springer Nature.</p>
+            <a href="https://link.springer.com/book/10.1007/978-981-97-8955-9">View record</a>
+          </div>
+        </details>
+        <details class="item" data-type="article">
+          <summary><h3 lang="en">Evolution of Crisis Communication: Exploring Organizational Perceptions and Social Media Adoption in Vietnam’s Dynamic Digital Landscape</h3><span class="type">2026 · Journal article · International Journal of Strategic Communication</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div lang="en">
+            <p class="work-meta">Ly-Le, T.-M., Le, V. T., Le, A.-T., Vu, H., &amp; Tran, T.</p>
+            <p>International Journal of Strategic Communication.</p>
+            <p>Published online on 13 October 2026.</p>
+            <a href="https://doi.org/10.1080/1553118X.2026.2733129">View publication</a>
+          </div>
+        </details>
+        <details class="item" data-type="project">
+          <summary><h3>Corporate crisis response strategies on social media in Vietnam: A content analysis of apologies and corrections from 2024 to 2026</h3><span class="type">2026 · Project · Nguyen Tat Thanh University</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div>
+            <p class="work-meta">University research project · Nguyen Tat Thanh University</p>
+            <p>Role: Principal investigator</p>
+          </div>
+        </details>
+        <details class="item" data-type="talk">
+          <summary><h3 lang="en">Platformed Stardom and Affective Governance: Influencer Celebrity, Biopower, and Post-Digital Subjectivity in Vietnam</h3><span class="type">2026 · Presentation · The Third International Asian Stardom, Celebrity and Fandom Conference</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div>
+            <p class="work-meta" lang="en">Viet Tho Le – Nguyen Tat Thanh University</p>
+            <p lang="en">The Third International Asian Stardom, Celebrity and Fandom Conference</p>
+            <p>University of Nottingham Ningbo China · 23–25 October 2026</p>
+            <a href="https://www.nottingham.edu.cn/en/humanities-and-social-sciences/schools-and-department/international-communications/research/events/asian-stardom-celebrity-and-fandom-conference.aspx">View conference details</a>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+  <section class="contact" id="lien-he" aria-labelledby="contact-title">
+    <div class="wrap split">
+      <div>
+        <h2 id="contact-title">Contact</h2>
+        <p class="section-intro">For academic enquiries and collaboration proposals.</p>
+      </div>
+      <div>
+        <address class="contact-card">
+          <strong>Viet Tho Le</strong>
+          <dl class="contact-links">
+            <div><dt>Email</dt><dd><a href="mailto:leviettho@gmail.com">leviettho@gmail.com</a></dd></div>
+            <div><dt>ORCID</dt><dd><a href="https://orcid.org/0000-0003-2143-6092">0000-0003-2143-6092</a></dd></div>
+          </dl>
+        </address>
+        <form id="sms-form" class="contact-message" action="sms:+84901334659" hidden>
+          <label for="sms-message">Message</label>
+          <textarea id="sms-message" name="body" rows="4" required aria-describedby="sms-help"></textarea>
+          <p id="sms-help">Your messaging app will open so you can review and send your text. If the message is missing, copy it from the field above.</p>
+          <button type="submit">Open messaging app</button>
+        </form>
+        <noscript><p class="contact-sms-fallback"><a href="sms:+84901334659">Open messaging app</a></p></noscript>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap"><span>Viet Tho Le</span><a href="#dau-trang">Back to top</a></div></footer>
+<script>
+const sectionLinks = [...document.querySelectorAll('header nav a[href^="#"]')];
+function updateCurrentSection() {
+  const current = sectionLinks.find(link => link.hash === window.location.hash) || sectionLinks[0];
+  for (const link of sectionLinks) {
+    if (link === current) {
+      link.setAttribute('aria-current', link.hash === '#dau-trang' ? 'page' : 'location');
+    } else {
+      link.removeAttribute('aria-current');
+    }
+  }
+}
+updateCurrentSection();
+window.addEventListener('hashchange', updateCurrentSection);
+
+const smsForm = document.querySelector('#sms-form');
+const smsMessage = document.querySelector('#sms-message');
+smsMessage.addEventListener('input', () => smsMessage.setCustomValidity(''));
+smsForm.addEventListener('submit', (event) => {
+  event.preventDefault();
+  const message = smsMessage.value.trim();
+  if (!message) {
+    smsMessage.setCustomValidity('Please enter a message.');
+    smsMessage.reportValidity();
+    return;
+  }
+
+  // Apple Messages uses an ampersand before the body on iOS and iPadOS.
+  const usesAppleMessages = /iPhone|iPad|iPod/.test(navigator.userAgent)
+    || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  const separator = usesAppleMessages ? '&' : '?';
+  const recipient = smsForm.getAttribute('action');
+  window.location.assign(recipient + separator + 'body=' + encodeURIComponent(message));
+});
+smsForm.hidden = false;
+</script>
+<script src="site-language.js" defer></script>
+</body>
+</html>

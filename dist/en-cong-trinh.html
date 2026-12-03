@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Research by Viet Tho Le, including books, book chapters, journal articles, projects and presentations.">
+<meta name="theme-color" content="#f9f7eb">
+<title>Research | Viet Tho Le</title>
+<style>
+:root{color-scheme:light;--paper:#f9f7eb;--ink:#233d4d;--muted:#496272;--line:#d4d9d7;--accent:#446a82;--white:#fffdf6;--title:#4d758c;--serif:Georgia,"Times New Roman",serif;--sans:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.65 var(--sans)}
+h1,h2,h3,p,figure{margin:0}
+a{color:inherit;text-underline-offset:.25em}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid #426d87;outline-offset:5px}
+[hidden]{display:none!important}
+.wrap{width:min(1180px,calc(100% - 112px));margin-inline:auto}
+.skip{position:absolute;z-index:5;top:12px;left:12px;padding:10px 16px;color:var(--white);background:var(--ink);transform:translateY(-150%)}
+.skip:focus{transform:translateY(0)}
+header .wrap{min-height:78px;display:flex;justify-content:space-between;align-items:center;gap:24px}
+.brand{font:800 .96rem/1 var(--sans);letter-spacing:.025em;text-transform:uppercase;white-space:nowrap;text-decoration:none}
+header nav{display:flex;flex-wrap:wrap;gap:4px clamp(12px,1.9vw,28px);font-size:.83rem;font-weight:700;letter-spacing:.045em;text-transform:uppercase}
+header nav a{text-decoration:none;padding-block:10px;color:var(--muted)}
+header nav a:hover,header nav a[aria-current]{color:var(--ink);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.4em}
+.text-link:hover{color:var(--ink);text-decoration:underline}
+.work-meta{font-size:.93rem;font-weight:650}
+.item>div{margin:0 52px 23px 0;color:var(--muted);max-width:60ch}
+.item>div p+p{margin-top:8px}
+.item>div a{display:inline-block;margin-top:9px;color:var(--ink);font-weight:700}
+.work{background:#eaf0ed;padding-block:74px 86px}
+.filters{margin:26px 0 24px;display:flex;flex-wrap:wrap;gap:8px}
+.filter{background:transparent;border:1px solid #9b9f98;border-radius:2px;padding:7px 12px;font-size:.875rem;font-weight:650}
+.filter:hover{border-color:var(--ink)}
+.filter[aria-pressed=true]{background:var(--ink);color:var(--white);border-color:var(--ink)}
+.cards{border-top:1px solid #c2cecd}
+.item{border-bottom:1px solid #c2cecd}
+.item summary{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 18px;align-items:center;padding:21px 0;cursor:pointer;list-style:none}
+.item summary h3,.item summary .type{grid-column:1;overflow-wrap:anywhere}
+.item summary .toggle{grid-column:2;grid-row:1/3}
+summary::-webkit-details-marker{display:none}
+.item summary:hover h3{color:var(--accent)}
+.type{font-size:.88rem;color:var(--accent);font-weight:700}
+h3{font:400 clamp(1.28rem,2.35vw,1.8rem)/1.23 var(--serif)}
+.toggle{display:grid;place-items:center;width:36px;height:36px;border:1px solid #9b9f98;border-radius:50%;font-size:1.3rem;line-height:1}
+.toggle::before{content:"+"}
+details[open] .toggle::before{content:"−"}
+footer{background:var(--ink);color:#e1ded5;font-size:.875rem}
+footer .wrap{border-top:1px solid #718087;padding-block:20px;display:flex;justify-content:space-between;gap:12px}
+@media(max-width:1000px){.wrap{width:calc(100% - 64px)}}
+@media(max-width:900px){
+.wrap{width:calc(100% - 40px)}
+header .wrap{min-height:0;flex-direction:column;align-items:flex-start;gap:8px;padding-block:17px 8px}
+header nav{gap:0 16px}
+}
+.work{background:var(--paper);padding-block:clamp(36px,7vw,76px) 72px}
+.work-heading{border-top:1px solid var(--line);padding-top:clamp(24px,4vw,50px)}
+.work h1{font:400 clamp(3.25rem,8vw,6.5rem)/1.05 var(--serif);letter-spacing:-.05em;color:var(--title)}
+.section-intro{margin-top:12px;color:var(--muted)}
+.item h3{overflow-wrap:anywhere}
+@media(max-width:680px){
+.item summary{column-gap:12px;padding-block:16px}
+.item>div{margin:0 22px 19px 0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+</style>
+<link rel="stylesheet" href="site-language.css">
+<link rel="alternate" hreflang="vi" href="cong-trinh.html">
+<link rel="alternate" hreflang="en" href="en-cong-trinh.html">
+</head>
+<body id="dau-trang">
+<a class="skip" href="#noi-dung">Skip to content</a>
+<header>
+  <div class="wrap site-header">
+    <a class="brand" href="en.html#dau-trang">Viet Tho Le</a>
+    <nav aria-label="Main navigation">
+      <a href="en.html#dau-trang">Home</a>
+      <a href="en.html#gioi-thieu">About</a>
+      <a href="en-cong-trinh.html" aria-current="page">Research</a>
+      <a href="en-van-hoa.html">Culture &amp; Life</a>
+      <a href="en-cv.html">CV</a>
+      <a href="en.html#lien-he">Contact</a>
+    </nav>
+    <div class="language-switch" role="group" aria-label="Language">
+      <a href="cong-trinh.html" hreflang="vi" lang="vi" aria-label="Tiếng Việt">VI</a>
+      <a href="en-cong-trinh.html" hreflang="en" lang="en" aria-label="English" aria-current="page">EN</a>
+    </div>
+  </div>
+</header>
+<main id="noi-dung">
+  <section class="work" id="cong-trinh" aria-labelledby="work-title">
+    <div class="wrap">
+      <div class="work-heading">
+        <h1 id="work-title">Research</h1>
+        <p class="section-intro">Books, book chapters, journal articles, projects and presentations.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Filter research" hidden>
+        <button class="filter" type="button" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter" type="button" data-filter="book" aria-pressed="false">Books &amp; chapters</button>
+        <button class="filter" type="button" data-filter="article" aria-pressed="false">Journal article</button>
+        <button class="filter" type="button" data-filter="project" aria-pressed="false">Project</button>
+        <button class="filter" type="button" data-filter="talk" aria-pressed="false">Presentation</button>
+      </div>
+      <div class="cards">
+        <details class="item" data-type="book">
+          <summary><h3 lang="en">Managed More Than Contested: Information Disorder, Blame and Urban Trust in Ho Chi Minh City’s Floods and Health Crises</h3><span class="type">2026 · Book chapter contribution · Urban Cyfluence Blueprint: Volume 1 – Asia</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div lang="en">
+            <p class="work-meta">Viet Tho Le</p>
+            <p>Contribution to Chapter 6, “Information Disorder, Public Narratives &amp; Institutional Trust,” in <cite>Urban Cyfluence Blueprint: Volume 1 – Asia</cite>. Urban Cyfluence Blueprint (Cyfluence Research Center), 2026.</p>
+            <p>Volume editors listed in Crossref: Eilon Bendet and Florian Frank.</p>
+            <a href="https://doi.org/10.67592/ucb.v1.ch06">View Chapter 6 DOI</a>
+          </div>
+        </details>
+        <details class="item" data-type="book">
+          <summary><h3 lang="en">Personas, Platforms, and the National Imaginary: The Global Appeal of Vietnamese Celebrities in the Digital Era</h3><span class="type">2026 · Book chapter · Bloomsbury Academic</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div lang="en">
+            <p class="work-meta">Le, V. T., &amp; Le, A. T.</p>
+            <p>In S. Redmond, J. Xu, &amp; L. Zhang (Eds.), Border Crossings in Contemporary Asian Celebrity and Fandom. Bloomsbury Academic.</p>
+            <a href="https://www.bloomsbury.com/us/border-crossings-in-contemporary-asian-celebrity-and-fandom-9781350530805/">View record</a>
+          </div>
+        </details>
+        <details class="item" data-type="book">
+          <summary><h3 lang="en">Influencer Politics in Vietnam: Empowering Democracy or Authoritarianism?</h3><span class="type">2025 · Book chapter · Hong Kong University Press</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div lang="en">
+            <p class="work-meta">Le, A. T., &amp; Le, V. T.</p>
+            <p>In J. Xu, G. Donnar, &amp; D. Garg (Eds.), Asian Celebrity Cultures in the Digital Age. Hong Kong University Press.</p>
+            <a href="https://www.jstor.org/stable/jj.34206972">View record</a>
+          </div>
+        </details>
+        <details class="item" data-type="book">
+          <summary><h3 lang="en">Ethical Implications of AI-Aided Decision-Making in Public Relations</h3><span class="type">2025 · Book chapter · KI in Medien, Kommunikation und Marketing</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div lang="en">
+            <p class="work-meta">Ly-Le, T. M., &amp; Le, V. T.</p>
+            <p>KI in Medien, Kommunikation und Marketing: Wirtschaftliche, gesellschaftliche und rechtliche Perspektiven, p. 323.</p>
+          </div>
+        </details>
+        <details class="item" data-type="book">
+          <summary><h3 lang="en">Social Media and Political Participation in Vietnam: Disrupting Journalism in the Virtual Public Sphere</h3><span class="type">2024 · Book · Springer Nature</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div lang="en">
+            <p class="work-meta">Le, V. T., Ly-Le, T. M., &amp; Ha, L.</p>
+            <p>Springer Nature.</p>
+            <a href="https://link.springer.com/book/10.1007/978-981-97-8955-9">View record</a>
+          </div>
+        </details>
+        <details class="item" data-type="book">
+          <summary><h3 lang="en">Vietnam: Dynamic response and communication strategy in the COVID-19 pandemic</h3><span class="type">2024 · Book chapter · Routledge</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div lang="en">
+            <p class="work-meta">Ly-Le, T. M., Le, V. T., &amp; Nguyen, T. T.</p>
+            <p>In D. Lilleker, I. Coman, M. Gregor, &amp; E. Novelli (Eds.), Risk Communication and COVID-19: Governmental Communication and Management of the Pandemic. Routledge.</p>
+          </div>
+        </details>
+        <details class="item" data-type="book">
+          <summary><h3 lang="en">Holding the line: Responsibility, digital citizenship and the platforms</h3><span class="type">2022 · Book chapter · Palgrave Macmillan</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div lang="en">
+            <p class="work-meta">Green, L., &amp; Le, V. T.</p>
+            <p>In T. Flew &amp; F. Martin (Eds.), Digital Platform Regulation: Global Perspectives on Internet Governance. Palgrave Macmillan.</p>
+          </div>
+        </details>
+        <details class="item" data-type="book">
+          <summary><h3 lang="en">Foreign Information Manipulation and Interference</h3><span class="type">Forthcoming · Book chapter · Routledge</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div lang="en">
+            <p class="work-meta">Le, V. T.</p>
+            <p>In Foreign Information Manipulation and Interference in Vietnam: Regulatory Challenges and Policy Responses. Routledge.</p>
+            <p>Forthcoming, as listed in the CV.</p>
+          </div>
+        </details>
+        <details class="item" data-type="book">
+          <summary><h3 lang="en">Media in Vietnam’s Market-Oriented Economy</h3><span class="type">Forthcoming · Book · Cambridge Scholars Publishing</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div lang="en">
+            <p class="work-meta">Le, V. T.</p>
+            <p>Cambridge Scholars Publishing.</p>
+            <p>Forthcoming, as listed in the CV.</p>
+          </div>
+        </details>
+        <details class="item" data-type="book">
+          <summary><h3 lang="en">Vietnamese Public Relations History</h3><span class="type">Forthcoming · Book chapter · Routledge</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div lang="en">
+            <p class="work-meta">Le, V. T., &amp; Ly-Le, T. M.</p>
+            <p>In C. Myers (Ed.), The Routledge Companion to Public Relations History. Routledge.</p>
+            <p>Forthcoming, as listed in the CV.</p>
+          </div>
+        </details>
+        <details class="item" data-type="article">
+          <summary><h3 lang="en">Evolution of Crisis Communication: Exploring Organizational Perceptions and Social Media Adoption in Vietnam’s Dynamic Digital Landscape</h3><span class="type">2026 · Journal article · International Journal of Strategic Communication</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div lang="en">
+            <p class="work-meta">Ly-Le, T.-M., Le, V. T., Le, A.-T., Vu, H., &amp; Tran, T.</p>
+            <p>International Journal of Strategic Communication.</p>
+            <p>Published online on 13 October 2026.</p>
+            <a href="https://doi.org/10.1080/1553118X.2026.2733129">View publication</a>
+          </div>
+        </details>
+        <details class="item" data-type="article" lang="en">
+          <summary><h3>Performing authenticity, amplifying authority: Influencer propaganda and digital patriotism in Vietnam</h3><span class="type">2026 · Bình luận học thuật · Critical Asian Studies Commentary Board</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div>
+            <p class="work-meta">Viet Tho Le · Critical Asian Studies Commentary Board</p>
+            <p>A commentary on how influencers express digital patriotism on social media in Vietnam.</p>
+            <a href="https://doi.org/10.52698/AUTS1180">Read the commentary</a>
+          </div>
+        </details>
+        <details class="item" data-type="article" lang="en">
+          <summary><h3>News frames for COVID-19 – a comparison of Australian (Australian Broadcasting Corporation) and Vietnamese (Tuoi Tre Online) online news services in two key weeks in 2020</h3><span class="type">2024 · Journal article · Media International Australia</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div>
+            <p class="work-meta">Viet Tho Le and Lelia Green · Media International Australia</p>
+            <p>The article compares how ABC and Tuoi Tre Online framed COVID-19 coverage in two weeks of 2020. It was first published online in 2023 and appeared in the May 2024 issue.</p>
+            <a href="https://doi.org/10.1177/1329878X231198317">View publication</a>
+          </div>
+        </details>
+        <details class="item" data-type="article">
+          <summary><h3 lang="en">Navigating the infodemic: assessing digital literacy and misinformation vulnerability among senior citizens in Vietnam during COVID-19</h3><span class="type">2024 · Journal article · Health &amp; New Media Research</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div lang="en">
+            <p class="work-meta">Ly-Le, T.-M., &amp; Le, V. T.</p>
+            <p>Health &amp; New Media Research, 8(2), 3–11.</p>
+            <a href="https://doi.org/10.22720/hnmr.2023.00052">View publication</a>
+          </div>
+        </details>
+        <details class="item" data-type="article">
+          <summary><h3 lang="en">Entrepreneur’s Roles During Business Growth Stage and Their Exit Routes: The Case of the Public Relations Industry</h3><span class="type">2023 · Journal article · DeReMa (Development Research of Management): Jurnal Manajemen</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div lang="en">
+            <p class="work-meta">Ly-Le, T. M., &amp; Le, V. T.</p>
+            <p>DeReMa (Development Research of Management): Jurnal Manajemen, 18(2), 144–156.</p>
+            <a href="https://ojs.uph.edu/index.php/DJM/article/view/7294">View publication</a>
+          </div>
+        </details>
+        <details class="item" data-type="article" lang="en">
+          <summary><h3>Regulating social media and influencers within Vietnam</h3><span class="type">2022 · Journal article · Policy &amp; Internet</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div>
+            <p class="work-meta">Viet Tho Le and Jonathon Hutchinson · Policy &amp; Internet</p>
+            <p>This article examines Vietnamese regulation of social media and influencers through a case study of livestreaming.</p>
+            <a href="https://doi.org/10.1002/poi3.325">View publication</a>
+          </div>
+        </details>
+        <details class="item" data-type="article">
+          <summary><h3 lang="en">The power of the individual voice: interrogating continuity at a time when the open communication of research is disrupted by unruly speakers and publics</h3><span class="type">2021 · Journal article · Communication Research and Practice</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div lang="en">
+            <p class="work-meta">Green, L., &amp; Le, V. T.</p>
+            <p>Communication Research and Practice, 6(4), 284–297.</p>
+            <a href="https://doi.org/10.1080/22041451.2020.1880484">View publication</a>
+          </div>
+        </details>
+        <details class="item" data-type="article">
+          <summary><h3 lang="en">Two stories: The emergence of the Vietnamese social media</h3><span class="type">2018 · Journal article · Media International Australia</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div lang="en">
+            <p class="work-meta">Le, V. T.</p>
+            <p>Media International Australia, 168(1), 93–107.</p>
+            <a href="https://doi.org/10.1177/1329878X18783010">View publication</a>
+          </div>
+        </details>
+        <details class="item" data-type="article">
+          <summary><h3 lang="vi">Mảnh hồn Chàm</h3><span class="type">2011 · Article · Văn hóa học</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div>
+            <p class="work-meta">Viet Tho Le</p>
+            <p>Văn hóa học · 8 March 2011</p>
+            <a href="http://vanhoahoc.vn/nghien-cuu/van-hoa-viet-nam/van-hoa-cac-dan-toc-thieu-so/1936-le-viet-tho-manh-hon-cham.html">Read article</a>
+          </div>
+        </details>
+        <details class="item" data-type="article">
+          <summary><h3 lang="vi">Cần đánh giá xác đáng phong cách Bình Định trong nghệ thuật Champa</h3><span class="type">2003 · Journal article · Nghiên cứu Văn hóa – Nghệ thuật</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div>
+            <p class="work-meta">Viet Tho Le</p>
+            <p>Nghiên cứu Văn hóa – Nghệ thuật, no. 4, pp. 57–59.</p>
+          </div>
+        </details>
+        <details class="item" data-type="article">
+          <summary><h3 lang="vi">Thức nhận không gian sơn mài</h3><span class="type">2000 · Journal article · Nghiên cứu Văn hóa – Nghệ thuật</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div>
+            <p class="work-meta">Viet Tho Le</p>
+            <p>Nghiên cứu Văn hóa – Nghệ thuật, no. 9, pp. 65–66 and 70.</p>
+          </div>
+        </details>
+        <details class="item" data-type="article">
+          <summary><h3 lang="vi">Gia đình truyền thống và xây dựng gia đình văn hóa ở Việt Nam hiện nay</h3><span class="type">1997 · Journal article · Nghiên cứu Văn hóa – Nghệ thuật</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div>
+            <p class="work-meta">Viet Tho Le</p>
+            <p>Nghiên cứu Văn hóa – Nghệ thuật, no. 7, pp. 43–47.</p>
+          </div>
+        </details>
+        <details class="item" data-type="project">
+          <summary><h3 lang="en">Is AI Good for Public Infrastructure? Co-designing a Southeast Asian AI Barometer</h3><span class="type">2026–2027 · Project · University of Sydney</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div>
+            <p class="work-meta">University of Sydney</p>
+            <p>Application identifier: 2026/HE000963</p>
+            <p>Role: Partner team member in Vietnam</p>
+          </div>
+        </details>
+        <details class="item" data-type="project">
+          <summary><h3 lang="en">Building the Tower of Babel: Underspheres and the Fractured Politics of AI Regulation - Comparative Cases from Vietnam, Singapore, and Australia</h3><span class="type">2025–2029 · Project · University of Sydney</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div lang="en">
+            <p class="work-meta">Research Team Member</p>
+            <p>University of Sydney, Australia</p>
+            <p>Application Identifier: 2025/HE001473</p>
+          </div>
+        </details>
+        <details class="item" data-type="project">
+          <summary><h3>Corporate crisis response strategies on social media in Vietnam: A content analysis of apologies and corrections from 2024 to 2026</h3><span class="type">2026 · Project · Nguyen Tat Thanh University</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div>
+            <p class="work-meta">University research project · Nguyen Tat Thanh University</p>
+            <p>Role: Principal investigator</p>
+          </div>
+        </details>
+        <details class="item" data-type="project">
+          <summary><h3 lang="en">Digital Safety and Citizenship Roundtables: Using Consultation and Creativity to Engage Stakeholders (Children, Policy Influencers, Industry) in Best Practice in India, South Korea, and Australia</h3><span class="type">2022 · Project · ECU/Centre for the Digital Child</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div>
+            <p class="work-meta">Role: Research team member</p>
+            <p>The project used consultation and creative activities to engage children, policy influencers and industry representatives in exploring digital safety practices in India, South Korea and Australia.</p>
+            <a href="https://researchportal.murdoch.edu.au/esploro/outputs/report/Contexts-for-Childrens-Digital-Citizenship-in/991005571668207891">View project record</a>
+            <p><strong>Research report · 2022</strong></p>
+            <p lang="en">Stevenson, K., Jayakumar, E., Le, V. T., Ryu, Y., &amp; See, H.</p>
+            <p lang="en"><cite>Contexts for Children’s digital citizenship in India, Korea and Australia: A literature review</cite>. ECU/Centre for the Digital Child.</p>
+            <a href="https://doi.org/10.25958/ccf2-kp05">View research report</a>
+          </div>
+        </details>
+        <details class="item" data-type="talk">
+          <summary><h3 lang="en">Platformed Stardom and Affective Governance: Influencer Celebrity, Biopower, and Post-Digital Subjectivity in Vietnam</h3><span class="type">2026 · Presentation · The Third International Asian Stardom, Celebrity and Fandom Conference</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div>
+            <p class="work-meta" lang="en">Viet Tho Le – Nguyen Tat Thanh University</p>
+            <p lang="en">The Third International Asian Stardom, Celebrity and Fandom Conference</p>
+            <p>University of Nottingham Ningbo China · 23–25 October 2026</p>
+            <a href="https://www.nottingham.edu.cn/en/humanities-and-social-sciences/schools-and-department/international-communications/research/events/asian-stardom-celebrity-and-fandom-conference.aspx">View conference details</a>
+          </div>
+        </details>
+        <details class="item" data-type="talk">
+          <summary><h3>From Skills to AI Literacy: Reframing Communication Education in Vietnam’s Digital Transformation Context</h3><span class="type">2026 · Presentation · Digital Gap and AI Literacy International Conference</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div>
+            <p class="work-meta">Viet Tho Le · Digital Gap and AI Literacy International Conference</p>
+            <p>A presentation on AI literacy in communication education in Vietnam.</p>
+          </div>
+        </details>
+        <details class="item" data-type="talk">
+          <summary><h3 lang="en">Internet governance and regulation for children</h3><span class="type">2026 · Presentation · The Regulation of Children’s Use of Digital Media in the Asia Pacific</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div lang="en">
+            <p class="work-meta">Le, V. T. · Invited panelist, Panel 1</p>
+            <p><cite>The Regulation of Children’s Use of Digital Media in the Asia Pacific</cite></p>
+            <p>Deakin University, Melbourne, Australia and online · <time datetime="2026-06-17">17 June 2026</time></p>
+          </div>
+        </details>
+        <details class="item" data-type="talk">
+          <summary><h3 lang="en">Evolution of crisis communication: exploring organizational perceptions and social media adoption in Vietnam’s dynamic digital landscape</h3><span class="type">2025 · Conference proceedings · NXB Khoa học - Công nghệ - Truyền thông</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div lang="en">
+            <p class="work-meta">Ly-Le, T. M., Le, V. T., Le, A. T., Ha, V., &amp; Tuan, T.</p>
+            <p>In Truyền thông như xúc tác phát triển – Việt Nam trong bối cảnh toàn cầu. NXB Khoa học - Công nghệ - Truyền thông.</p>
+          </div>
+        </details>
+        <details class="item" data-type="talk">
+          <summary><h3 lang="en">Cases of FIMI in Vietnam: Exploring different platforms, targets, and tactics</h3><span class="type">2024 · Presentation · CENS Conference on DRUMS 2024</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div lang="en">
+            <p class="work-meta">Le, V. T. · Paper presentation</p>
+            <p><cite>CENS Conference on DRUMS 2024: Information Manipulation and Interference in the Global Political Environment of Uncertainty</cite></p>
+            <p>Nanyang Technological University, Singapore</p>
+          </div>
+        </details>
+        <details class="item" data-type="talk">
+          <summary><h3 lang="en">TikTok regulations in Vietnam: Between the risks and the opportunities</h3><span class="type">2023 · Presentation · “TikTok &amp; Children” Symposium</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div lang="en">
+            <p class="work-meta">Le, V. T., &amp; Ly-Le, T. M.</p>
+            <p><cite>“TikTok &amp; Children” Symposium</cite> · Western Australia</p>
+          </div>
+        </details>
+        <details class="item" data-type="talk">
+          <summary><h3 lang="en">Facebook and online political participation among young Vietnamese people</h3><span class="type">2019 · Presentation · ANZCA 2019 Conference</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div lang="en">
+            <p class="work-meta">Le, V. T.</p>
+            <p>Australian and New Zealand Communication Association (ANZCA) 2019 Conference, Canberra, ACT, Australia.</p>
+          </div>
+        </details>
+        <details class="item" data-type="talk">
+          <summary><h3 lang="en">The “Battle for truth” in the Vietnamese Facebook context</h3><span class="type">2021 · Presentation · ANZCA 2021 Conference</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div lang="en">
+            <p class="work-meta">Le, V. T.</p>
+            <p><cite>Proceedings of the Australian and New Zealand Communication Association (ANZCA) 2021 Conference</cite></p>
+          </div>
+        </details>
+        <details class="item" data-type="talk">
+          <summary><h3 lang="en">The Australian Facebook news ban: Exposing Facebook’s power and influence in Australia</h3><span class="type">2021 · Presentation · ANZCA 2021 Conference</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div lang="en">
+            <p class="work-meta">Jaunzems, K., Le, V. T., &amp; Green, L.</p>
+            <p><cite>Proceedings of the Australian and New Zealand Communication Association (ANZCA) 2021 Conference</cite></p>
+          </div>
+        </details>
+        <details class="item" data-type="talk">
+          <summary><h3 lang="en">‘Red Napoleon’: What does social media try to reinforce stereotypes</h3><span class="type">2017 · Conference proceedings · Minority Stereotypes in Digital Culture Symposium</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div lang="en">
+            <p class="work-meta">Le, V. T.</p>
+            <p>Proceedings of the Minority Stereotypes in Digital Culture Symposium.</p>
+          </div>
+        </details>
+        <details class="item" data-type="talk">
+          <summary><h3 lang="en">Two stories: The emergence of the Vietnamese social media</h3><span class="type">2017 · Conference proceedings · ANZCA 2017 Conference</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div lang="en">
+            <p class="work-meta">Le, V. T.</p>
+            <p>Proceedings of the Australian and New Zealand Communication Association (ANZCA) 2017 Conference.</p>
+          </div>
+        </details>
+        <details class="item" data-type="talk">
+          <summary><h3 lang="en">Reevaluating the so-called Binh Dinh style in Champa’s art</h3><span class="type">2000 · Presentation · Promotion and Reservation of Champa Cultural Heritage</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div lang="en">
+            <p class="work-meta">Le, V. T.</p>
+            <p>Promotion and Reservation of Champa Cultural Heritage. Cultural and Arts Studies Journal and People’s Committee of Ninh Thuan Province, Thap Cham, Ninh Thuan, Vietnam.</p>
+          </div>
+        </details>
+        <details class="item" data-type="talk">
+          <summary><h3 lang="en">Champa pottery in Binh Dinh in the 11th-14th Century</h3><span class="type">1997 · Presentation · Vietnamese Ceramics</span><span class="toggle" aria-hidden="true"></span></summary>
+          <div lang="en">
+            <p class="work-meta">Le, V. T.</p>
+            <p>Vietnamese Ceramics. Directorate for Standards, Metrology and Quality and the Institute of Fine Arts of Vietnamese University of Fine Arts, Hanoi, Vietnam.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap"><a href="en.html">Viet Tho Le</a><a href="#dau-trang">Back to top</a></div></footer>
+<script>
+const filters = document.querySelector('.filters');
+const buttons = filters.querySelectorAll('button');
+const entries = document.querySelectorAll('.item');
+
+filters.addEventListener('click', (event) => {
+  const selected = event.target.closest('button[data-filter]');
+  if (!selected) return;
+
+  for (const button of buttons) {
+    button.setAttribute('aria-pressed', String(button === selected));
+  }
+  for (const entry of entries) {
+    entry.hidden = selected.dataset.filter !== 'all' && selected.dataset.filter !== entry.dataset.type;
+  }
+});
+
+filters.hidden = false;
+</script>
+</body>
+</html>

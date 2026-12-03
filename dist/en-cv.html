@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Curriculum vitae of Viet Tho Le.">
+<meta name="theme-color" content="#f9f7eb">
+<title>Viet Tho Le | CV</title>
+<style>
+:root{color-scheme:light;--paper:#f9f7eb;--ink:#233d4d;--muted:#496272;--line:#d4d9d7;--accent:#446a82;--white:#fffdf6;--title:#4d758c;--serif:Georgia,"Times New Roman",serif;--sans:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.65 var(--sans)}
+h1,h2,h3,p,figure{margin:0}
+a{color:inherit;text-underline-offset:.25em}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid #426d87;outline-offset:5px}
+[hidden]{display:none!important}
+.wrap{width:min(1180px,calc(100% - 112px));margin-inline:auto}
+.skip{position:absolute;z-index:5;top:12px;left:12px;padding:10px 16px;color:var(--white);background:var(--ink);transform:translateY(-150%)}
+.skip:focus{transform:translateY(0)}
+header .wrap{min-height:78px;display:flex;justify-content:space-between;align-items:center;gap:24px}
+.brand{font:800 .96rem/1 var(--sans);letter-spacing:.025em;text-transform:uppercase;white-space:nowrap;text-decoration:none}
+header nav{display:flex;flex-wrap:wrap;gap:4px clamp(12px,1.9vw,28px);font-size:.83rem;font-weight:700;letter-spacing:.045em;text-transform:uppercase}
+header nav a{text-decoration:none;padding-block:10px;color:var(--muted)}
+header nav a:hover,header nav a[aria-current]{color:var(--ink);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.4em}
+.text-link:hover{color:var(--ink);text-decoration:underline}
+
+@media(max-width:1000px){.wrap{width:calc(100% - 64px)}}
+@media(max-width:900px){
+.wrap{width:calc(100% - 40px)}
+header .wrap{min-height:0;flex-direction:column;align-items:flex-start;gap:8px;padding-block:17px 8px}
+header nav{gap:0 16px}
+}
+
+.cv-sheet{margin:24px auto 64px;padding:clamp(28px,6vw,72px);background:#fffdf7;border:1px solid #deded2}
+.cv-heading{display:flex;justify-content:space-between;align-items:start;gap:20px;padding-bottom:28px;border-bottom:2px solid var(--accent)}
+.cv-kind{font-size:.86rem;font-weight:750;letter-spacing:.09em;text-transform:uppercase;color:var(--accent)}
+.cv-heading h1{font:400 clamp(2.95rem,7vw,5.5rem)/1.04 var(--serif);letter-spacing:-.055em;margin:7px 0 12px}
+.cv-contacts{display:flex;align-items:baseline;gap:7px 20px;flex-wrap:wrap;color:var(--muted);font-size:.94rem}
+.cv-contacts a{overflow-wrap:anywhere}
+.print-button{border:1px solid var(--accent);border-radius:5px;background:var(--accent);color:#fff;padding:10px 19px;font-weight:700;white-space:nowrap}
+.print-button:hover{background:var(--ink)}
+.cv-section{margin-top:35px}
+.cv-section h2{font:400 clamp(1.65rem,3vw,2.3rem)/1.15 var(--serif);margin:0 0 13px;letter-spacing:-.025em}
+.cv-section>p,.cv-list,.cv-row p,.citation{color:#344c58}
+.cv-list{margin:0;padding-left:1.3em}
+.cv-list li+li{margin-top:5px}
+.cv-row,.cv-work{padding:12px 0;border-top:1px solid #dce2df}
+.cv-row{display:grid;grid-template-columns:10.5rem minmax(0,1fr);gap:12px}
+.cv-row h3,.cv-work h3{font-size:1rem;line-height:1.4}
+.cv-row p.dates,.dates{font-size:.83rem;font-weight:750;color:var(--accent)}
+.cv-work .dates{margin-bottom:3px}
+.citation p,.citation a{font-size:.92rem}
+.citation a{display:inline-block;overflow-wrap:anywhere}
+@media(max-width:580px){
+  .cv-sheet{margin:15px auto 32px;padding:21px}
+  .cv-heading{flex-wrap:wrap}
+  .cv-row{grid-template-columns:1fr;gap:3px}
+}
+@page{size:A4;margin:16mm 17mm}
+@media print{
+  body{background:#fff;color:#111;font:10pt/1.35 var(--sans)}
+  header,.skip,.print-button{display:none!important}
+  .cv-sheet{width:auto;margin:0;padding:0;border:0;background:#fff}
+  .cv-heading{display:block;padding-bottom:12pt;border-color:#666}
+  .cv-kind,.cv-contacts,.cv-section>p,.cv-list,.cv-row p,.dates,.citation{color:#222!important}
+  .cv-heading h1{font-size:29pt;margin:3pt 0 7pt}
+  .cv-contacts{font-size:9pt;gap:5pt 10pt}
+  .cv-section{margin-top:15pt}
+  .cv-section h2{font-size:16pt;margin-bottom:6pt;break-after:avoid}
+  .cv-row,.cv-work{padding:5pt 0;border-color:#bbb;break-inside:avoid}
+  .cv-row{grid-template-columns:8.8em minmax(0,1fr);gap:8pt}
+  .cv-row h3,.cv-work h3{font-size:10pt}
+  .cv-row p.dates,.dates,.citation p,.citation a{font-size:9pt}
+  p,li{orphans:2;widows:2}
+}
+
+</style>
+<link rel="stylesheet" href="site-language.css">
+<link rel="alternate" hreflang="vi" href="cv.html">
+<link rel="alternate" hreflang="en" href="en-cv.html">
+</head>
+<body>
+<a class="skip" href="#noi-dung">Skip to content</a>
+<header>
+  <div class="wrap site-header">
+    <a class="brand" href="en.html#dau-trang">Viet Tho Le</a>
+    <nav aria-label="Main navigation">
+      <a href="en.html#dau-trang">Home</a>
+      <a href="en.html#gioi-thieu">About</a>
+      <a href="en-cong-trinh.html">Research</a>
+      <a href="en-van-hoa.html">Culture &amp; Life</a>
+      <a href="en-cv.html" aria-current="page">CV</a>
+      <a href="en.html#lien-he">Contact</a>
+    </nav>
+    <div class="language-switch" role="group" aria-label="Language">
+      <a href="cv.html" hreflang="vi" lang="vi" aria-label="Tiếng Việt">VI</a>
+      <a href="en-cv.html" hreflang="en" lang="en" aria-label="English" aria-current="page">EN</a>
+    </div>
+  </div>
+</header>
+<main class="cv-sheet wrap" id="noi-dung">
+  <div class="cv-heading">
+    <div>
+      <p class="cv-kind">Curriculum Vitae</p>
+      <h1>Viet Tho Le</h1>
+      <div class="cv-contacts"><a href="mailto:leviettho@gmail.com">leviettho@gmail.com</a> <a href="tel:+84901334659">+84 901 334 659</a> <a href="https://orcid.org/0000-0003-2143-6092">0000-0003-2143-6092</a></div>
+    </div>
+    <button type="button" class="print-button">Print CV</button>
+  </div>
+<section class="cv-section"><h2>Professional Summary</h2>
+<p>Media and Communication scholar, senior journalist, and academic leader with more than 20 years of experience across Vietnam and international media systems, including the BBC, ABC and SBS. Research expertise spans AI ethics, generative AI, media governance, platform regulation, digital citizenship, influencer politics, public trust, and communication in the Asia-Pacific.</p></section>
+<section class="cv-section"><h2>Key Expertise</h2>
+<ul class="cv-list"><li>International Research: Specialized in AI, Creative Technologies, and Digital Citizenship within the Asia-Pacific region.</li><li>Academic Leadership: Experienced in curriculum development, faculty management (Vice-Dean level), and Master’s thesis supervision.</li><li>Media Professionalism: Senior-level experience in digital journalism, content creation, and newsroom management at global outlets like the BBC, ABC, SBS.</li><li>Strategic Publication: Author of numerous high-impact book and journal articles published by Springer and Routledge.</li></ul></section>
+<section class="cv-section"><h2>Education</h2>
+<article class="cv-row"><p class="dates">2017–2020</p><div><h3>PhD in Communications, Media Studies and Journalism</h3><p>Edith Cowan University, Australia</p></div></article>
+<article class="cv-row"><p class="dates">2015–2019</p><div><h3>Advanced Level in Political Theories</h3><p>Ho Chi Minh National Academy of Politics, Vietnam</p></div></article>
+<article class="cv-row"><p class="dates">2012–2014</p><div><h3>MA in Organisational and Professional Communications</h3><p>Victoria University, Australia</p></div></article>
+<article class="cv-row"><p class="dates">1995–1999</p><div><h3>BA in Journalism</h3><p>Academy of Journalism and Communications, Vietnam</p></div></article>
+</section>
+<section class="cv-section"><h2>Employment History</h2>
+<article class="cv-row"><p class="dates">Nov 2025–present</p><div><h3>Vice Dean, Faculty of Creative Communications</h3><p>Nguyen Tat Thanh University, Ho Chi Minh City, Vietnam</p></div></article>
+<article class="cv-row"><p class="dates">Oct 2025–present</p><div><h3>Adjunct Research Fellow</h3><p>Edith Cowan University, Perth, Australia</p></div></article>
+<article class="cv-row"><p class="dates">Apr–Oct 2025</p><div><h3>Lecturer, Media and Communication</h3><p>University of Information Technology, Vietnam National University Ho Chi Minh City</p></div></article>
+<article class="cv-row"><p class="dates">2024–present</p><div><h3>Visiting Lecturer</h3><p>Swinburne Vietnam</p><p>Delivering advanced courses in Public Relations and Media Studies.</p></div></article>
+<article class="cv-row"><p class="dates">2024–2025</p><div><h3>Vice-Dean, School of Media and Applied Arts</h3><p>University of Management and Technology Ho Chi Minh City</p></div></article>
+<article class="cv-row"><p class="dates">2023–2024</p><div><h3>Vice-Dean and Head of Journalism Department, Faculty of Public Relations and Communication</h3><p>Van Lang University</p></div></article>
+<article class="cv-row"><p class="dates">2022–2023</p><div><h3>Lecturer and Head of Journalism Department, Faculty of Public Relations and Communication</h3><p>Van Lang University</p></div></article>
+<article class="cv-row"><p class="dates">2020–2024</p><div><h3>Research Assistant</h3><p>Edith Cowan University, Perth, Australia</p></div></article>
+<article class="cv-row"><p class="dates">2019–2020</p><div><h3>Senior Digital Journalist</h3><p>British Broadcasting Corporation (BBC)</p></div></article>
+<article class="cv-row"><p class="dates">2017–2019</p><div><h3>Casual Producer</h3><p>Special Broadcasting Service (SBS), Melbourne, Australia</p></div></article>
+<article class="cv-row"><p class="dates">2014–2017</p><div><h3>Managing Editor</h3><p>Binh Dinh Newspaper, Vietnam</p></div></article>
+<article class="cv-row"><p class="dates">2013–2014</p><div><h3>Content Maker</h3><p>Australian Broadcasting Corporation (ABC), Melbourne, Australia</p></div></article>
+<article class="cv-row"><p class="dates">1999–2013</p><div><h3>Reporter</h3><p>Binh Dinh Newspaper, Vietnam</p></div></article>
+</section>
+<section class="cv-section"><h2>Research Projects and Grants</h2>
+<article class="cv-work"><p class="dates">Project · 2026–2027</p><h3>Is AI Good for Public Infrastructure? Co-designing a Southeast Asian AI Barometer</h3><div class="citation"><p class="work-meta">University of Sydney</p>
+            <p>Application Identifier: 2026/HE000963</p>
+            <p>Partner team member in Vietnam</p></div></article>
+<article class="cv-work"><p class="dates">Project · 2025–2029</p><h3>Building the Tower of Babel: Underspheres and the Fractured Politics of AI Regulation - Comparative Cases from Vietnam, Singapore, and Australia</h3><div class="citation"><p class="work-meta">Research Team Member</p>
+            <p>University of Sydney, Australia</p>
+            <p>Application Identifier: 2025/HE001473</p></div></article>
+<article class="cv-work"><p class="dates">Project · 2026</p><h3>Corporate crisis response strategies on social media in Vietnam: A content analysis of apologies and corrections from 2024 to 2026</h3><div class="citation"><p class="work-meta">University research project · Nguyen Tat Thanh University</p>
+            <p>Role: Principal investigator</p></div></article>
+<article class="cv-work"><p class="dates">Project · 2022</p><h3>Digital Safety and Citizenship Roundtables: Using Consultation and Creativity to Engage Stakeholders (Children, Policy Influencers, Industry) in Best Practice in India, South Korea, and Australia</h3><div class="citation"><p class="work-meta">Research Team Member</p>
+            <p>Edith Cowan University and the ARC Centre of Excellence for the Digital Child, with support from the LEGO Group. Funding listed in the CV: AUD 150,000.</p>
+            <a href="https://researchportal.murdoch.edu.au/esploro/outputs/report/Contexts-for-Childrens-Digital-Citizenship-in/991005571668207891">Project record</a>
+            <p><strong>Research report · 2022</strong></p>
+            <p lang="en">Stevenson, K., Jayakumar, E., Le, V. T., Ryu, Y., &amp; See, H.</p>
+            <p lang="en"><cite>Contexts for Children’s digital citizenship in India, Korea and Australia: A literature review</cite>. ECU/Centre for the Digital Child.</p>
+            <a href="https://doi.org/10.25958/ccf2-kp05">View research report</a></div></article></section>
+<section class="cv-section"><h2>Academic Supervision</h2>
+<p>Supervises master’s and PhD students in public relations and journalism, with a focus on influencer marketing and the integration of AI into contemporary communication strategies.</p></section>
+<section class="cv-section"><h2>Books and Book Chapters</h2>
+<article class="cv-work"><p class="dates">Chapter contribution · 2026</p><h3>Managed More Than Contested: Information Disorder, Blame and Urban Trust in Ho Chi Minh City’s Floods and Health Crises</h3><div class="citation"><p class="work-meta">Viet Tho Le</p>
+<p>Contribution to Chapter 6, “Information Disorder, Public Narratives &amp; Institutional Trust,” in <cite>Urban Cyfluence Blueprint: Volume 1 – Asia</cite>. Urban Cyfluence Blueprint (Cyfluence Research Center), 2026.</p>
+<p>Volume editors listed in Crossref: Eilon Bendet and Florian Frank.</p>
+<a href="https://doi.org/10.67592/ucb.v1.ch06">View Chapter 6 DOI</a></div></article>
+<article class="cv-work"><p class="dates">Book chapter · 2026</p><h3>Personas, Platforms, and the National Imaginary: The Global Appeal of Vietnamese Celebrities in the Digital Era</h3><div class="citation"><p class="work-meta">Le, V. T., &amp; Le, A. T.</p>
+            <p>In S. Redmond, J. Xu, &amp; L. Zhang (Eds.), Border Crossings in Contemporary Asian Celebrity and Fandom. Bloomsbury Academic.</p>
+            <a href="https://www.bloomsbury.com/us/border-crossings-in-contemporary-asian-celebrity-and-fandom-9781350530805/">View record</a></div></article>
+<article class="cv-work"><p class="dates">Book chapter · 2025</p><h3>Influencer Politics in Vietnam: Empowering Democracy or Authoritarianism?</h3><div class="citation"><p class="work-meta">Le, A. T., &amp; Le, V. T.</p>
+            <p>In J. Xu, G. Donnar, &amp; D. Garg (Eds.), Asian Celebrity Cultures in the Digital Age. Hong Kong University Press.</p>
+            <a href="https://www.jstor.org/stable/jj.34206972">View record</a></div></article>
+<article class="cv-work"><p class="dates">Book chapter · 2025</p><h3>Ethical Implications of AI-Aided Decision-Making in Public Relations</h3><div class="citation"><p class="work-meta">Ly-Le, T. M., &amp; Le, V. T.</p>
+            <p>KI in Medien, Kommunikation und Marketing: Wirtschaftliche, gesellschaftliche und rechtliche Perspektiven, p. 323.</p></div></article>
+<article class="cv-work"><p class="dates">Book · 2024</p><h3>Social Media and Political Participation in Vietnam: Disrupting Journalism in the Virtual Public Sphere</h3><div class="citation"><p class="work-meta">Le, V. T., Ly-Le, T. M., &amp; Ha, L.</p>
+            <p>Springer Nature.</p>
+            <a href="https://link.springer.com/book/10.1007/978-981-97-8955-9">View record</a></div></article>
+<article class="cv-work"><p class="dates">Book chapter · 2024</p><h3>Vietnam: Dynamic response and communication strategy in the COVID-19 pandemic</h3><div class="citation"><p class="work-meta">Ly-Le, T. M., Le, V. T., &amp; Nguyen, T. T.</p>
+            <p>In D. Lilleker, I. Coman, M. Gregor, &amp; E. Novelli (Eds.), Risk Communication and COVID-19: Governmental Communication and Management of the Pandemic. Routledge.</p></div></article>
+<article class="cv-work"><p class="dates">Book chapter · 2022</p><h3>Holding the line: Responsibility, digital citizenship and the platforms</h3><div class="citation"><p class="work-meta">Green, L., &amp; Le, V. T.</p>
+            <p>In T. Flew &amp; F. Martin (Eds.), Digital Platform Regulation: Global Perspectives on Internet Governance. Palgrave Macmillan.</p></div></article>
+<article class="cv-work"><p class="dates">Book chapter · Forthcoming</p><h3>Foreign Information Manipulation and Interference</h3><div class="citation"><p class="work-meta">Le, V. T.</p>
+            <p>In Foreign Information Manipulation and Interference in Vietnam: Regulatory Challenges and Policy Responses. Routledge.</p>
+            <p>Forthcoming, as listed in the CV.</p></div></article>
+<article class="cv-work"><p class="dates">Book · Forthcoming</p><h3>Media in Vietnam’s Market-Oriented Economy</h3><div class="citation"><p class="work-meta">Le, V. T.</p>
+            <p>Cambridge Scholars Publishing.</p>
+            <p>Forthcoming, as listed in the CV.</p></div></article>
+<article class="cv-work"><p class="dates">Book chapter · Forthcoming</p><h3>Vietnamese Public Relations History</h3><div class="citation"><p class="work-meta">Le, V. T., &amp; Ly-Le, T. M.</p>
+            <p>In C. Myers (Ed.), The Routledge Companion to Public Relations History. Routledge.</p>
+            <p>Forthcoming, as listed in the CV.</p></div></article></section>
+<section class="cv-section"><h2>Journal Articles and Commentary</h2>
+<article class="cv-work"><p class="dates">Journal article · 2026</p><h3>Evolution of Crisis Communication: Exploring Organizational Perceptions and Social Media Adoption in Vietnam’s Dynamic Digital Landscape</h3><div class="citation"><p class="work-meta">Ly-Le, T.-M., Le, V. T., Le, A.-T., Vu, H., &amp; Tran, T.</p>
+            <p>International Journal of Strategic Communication.</p>
+            <p>Published online on 13 October 2026.</p>
+            <a href="https://doi.org/10.1080/1553118X.2026.2733129">View publication</a></div></article>
+<article class="cv-work"><p class="dates">Commentary · 2026</p><h3>Performing authenticity, amplifying authority: Influencer propaganda and digital patriotism in Vietnam</h3><div class="citation"><p class="work-meta">Viet Tho Le · Critical Asian Studies Commentary Board</p>
+            <p>A commentary on how influencers express digital patriotism on social media in Vietnam.</p>
+            <a href="https://doi.org/10.52698/AUTS1180">Read the commentary</a></div></article>
+<article class="cv-work"><p class="dates">Journal article · 2024</p><h3>News frames for COVID-19 – a comparison of Australian (Australian Broadcasting Corporation) and Vietnamese (Tuoi Tre Online) online news services in two key weeks in 2020</h3><div class="citation"><p class="work-meta">Viet Tho Le and Lelia Green · Media International Australia</p>
+            <p>The article compares how ABC and Tuoi Tre Online framed COVID-19 coverage in two weeks of 2020. It was first published online in 2023 and appeared in the May 2024 issue.</p>
+            <a href="https://doi.org/10.1177/1329878X231198317">View publication</a></div></article>
+<article class="cv-work"><p class="dates">Journal article · 2024</p><h3>Navigating the infodemic: assessing digital literacy and misinformation vulnerability among senior citizens in Vietnam during COVID-19</h3><div class="citation"><p class="work-meta">Ly-Le, T.-M., &amp; Le, V. T.</p>
+            <p>Health &amp; New Media Research, 8(2), 3–11.</p>
+            <a href="https://doi.org/10.22720/hnmr.2023.00052">View publication</a></div></article>
+<article class="cv-work"><p class="dates">Journal article · 2023</p><h3>Entrepreneur’s Roles During Business Growth Stage and Their Exit Routes: The Case of the Public Relations Industry</h3><div class="citation"><p class="work-meta">Ly-Le, T. M., &amp; Le, V. T.</p>
+            <p>DeReMa (Development Research of Management): Jurnal Manajemen, 18(2), 144–156.</p>
+            <a href="https://ojs.uph.edu/index.php/DJM/article/view/7294">View publication</a></div></article>
+<article class="cv-work"><p class="dates">Journal article · 2022</p><h3>Regulating social media and influencers within Vietnam</h3><div class="citation"><p class="work-meta">Viet Tho Le and Jonathon Hutchinson · Policy &amp; Internet</p>
+            <p>This article examines Vietnamese regulation of social media and influencers through a case study of livestreaming.</p>
+            <a href="https://doi.org/10.1002/poi3.325">View publication</a></div></article>
+<article class="cv-work"><p class="dates">Journal article · 2021</p><h3>The power of the individual voice: interrogating continuity at a time when the open communication of research is disrupted by unruly speakers and publics</h3><div class="citation"><p class="work-meta">Green, L., &amp; Le, V. T.</p>
+            <p>Communication Research and Practice, 6(4), 284–297.</p>
+            <a href="https://doi.org/10.1080/22041451.2020.1880484">View publication</a></div></article>
+<article class="cv-work"><p class="dates">Journal article · 2018</p><h3>Two stories: The emergence of the Vietnamese social media</h3><div class="citation"><p class="work-meta">Le, V. T.</p>
+            <p>Media International Australia, 168(1), 93–107.</p>
+            <a href="https://doi.org/10.1177/1329878X18783010">View publication</a></div></article>
+<article class="cv-work"><p class="dates">Article · 2011</p><h3 lang="vi">Mảnh hồn Chàm</h3><div class="citation"><p class="work-meta">Viet Tho Le</p>
+            <p>Văn hóa học · 8 March 2011</p>
+            <a href="http://vanhoahoc.vn/nghien-cuu/van-hoa-viet-nam/van-hoa-cac-dan-toc-thieu-so/1936-le-viet-tho-manh-hon-cham.html">Read article</a></div></article>
+<article class="cv-work"><p class="dates">Journal article · 2003</p><h3 lang="vi">Cần đánh giá xác đáng phong cách Bình Định trong nghệ thuật Champa</h3><div class="citation"><p class="work-meta">Viet Tho Le</p>
+            <p>Nghiên cứu Văn hóa – Nghệ thuật, no. 4, pp. 57–59.</p></div></article>
+<article class="cv-work"><p class="dates">Journal article · 2000</p><h3 lang="vi">Thức nhận không gian sơn mài</h3><div class="citation"><p class="work-meta">Viet Tho Le</p>
+            <p>Nghiên cứu Văn hóa – Nghệ thuật, no. 9, pp. 65–66 and 70.</p></div></article>
+<article class="cv-work"><p class="dates">Journal article · 1997</p><h3 lang="vi">Gia đình truyền thống và xây dựng gia đình văn hóa ở Việt Nam hiện nay</h3><div class="citation"><p class="work-meta">Viet Tho Le</p>
+            <p>Nghiên cứu Văn hóa – Nghệ thuật, no. 7, pp. 43–47.</p></div></article></section>
+<section class="cv-section"><h2>Conference Papers and Presentations</h2>
+<article class="cv-work"><p class="dates">Presentation · 2026</p><h3>Platformed Stardom and Affective Governance: Influencer Celebrity, Biopower, and Post-Digital Subjectivity in Vietnam</h3><div class="citation"><p class="work-meta" lang="en">Viet Tho Le – Nguyen Tat Thanh University</p>
+            <p lang="en">The Third International Asian Stardom, Celebrity and Fandom Conference</p>
+            <p>University of Nottingham Ningbo China · 23–25 October 2026</p>
+            <a href="https://www.nottingham.edu.cn/en/humanities-and-social-sciences/schools-and-department/international-communications/research/events/asian-stardom-celebrity-and-fandom-conference.aspx">View conference details</a></div></article>
+<article class="cv-work"><p class="dates">Presentation · 2026</p><h3>From Skills to AI Literacy: Reframing Communication Education in Vietnam’s Digital Transformation Context</h3><div class="citation"><p class="work-meta">Viet Tho Le · Digital Gap and AI Literacy International Conference</p>
+            <p>A presentation on AI literacy in communication education in Vietnam.</p></div></article>
+<article class="cv-work"><p class="dates">Presentation · 2026</p><h3>Internet governance and regulation for children</h3><div class="citation"><p class="work-meta">Le, V. T. · Invited panelist, Panel 1</p>
+            <p><cite>The Regulation of Children’s Use of Digital Media in the Asia Pacific</cite></p>
+            <p>Deakin University, Melbourne, Australia and online · <time datetime="2026-06-17">17 June 2026</time></p></div></article>
+<article class="cv-work"><p class="dates">Proceedings paper · 2025</p><h3>Evolution of crisis communication: exploring organizational perceptions and social media adoption in Vietnam’s dynamic digital landscape</h3><div class="citation"><p class="work-meta">Ly-Le, T. M., Le, V. T., Le, A. T., Ha, V., &amp; Tuan, T.</p>
+            <p>In Truyền thông như xúc tác phát triển – Việt Nam trong bối cảnh toàn cầu. NXB Khoa học - Công nghệ - Truyền thông.</p></div></article>
+<article class="cv-work"><p class="dates">Presentation · 2024</p><h3>Cases of FIMI in Vietnam: Exploring different platforms, targets, and tactics</h3><div class="citation"><p class="work-meta">Le, V. T. · Paper presentation</p>
+            <p><cite>CENS Conference on DRUMS 2024: Information Manipulation and Interference in the Global Political Environment of Uncertainty</cite></p>
+            <p>Nanyang Technological University, Singapore</p></div></article>
+<article class="cv-work"><p class="dates">Presentation · 2023</p><h3>TikTok regulations in Vietnam: Between the risks and the opportunities</h3><div class="citation"><p class="work-meta">Le, V. T., &amp; Ly-Le, T. M.</p>
+            <p><cite>“TikTok &amp; Children” Symposium</cite> · Western Australia</p></div></article>
+<article class="cv-work"><p class="dates">Presentation · 2019</p><h3>Facebook and online political participation among young Vietnamese people</h3><div class="citation"><p class="work-meta">Le, V. T.</p>
+            <p>Australian and New Zealand Communication Association (ANZCA) 2019 Conference, Canberra, ACT, Australia.</p></div></article>
+<article class="cv-work"><p class="dates">Presentation · 2021</p><h3>The “Battle for truth” in the Vietnamese Facebook context</h3><div class="citation"><p class="work-meta">Le, V. T.</p>
+            <p><cite>Proceedings of the Australian and New Zealand Communication Association (ANZCA) 2021 Conference</cite></p></div></article>
+<article class="cv-work"><p class="dates">Presentation · 2021</p><h3>The Australian Facebook news ban: Exposing Facebook’s power and influence in Australia</h3><div class="citation"><p class="work-meta">Jaunzems, K., Le, V. T., &amp; Green, L.</p>
+            <p><cite>Proceedings of the Australian and New Zealand Communication Association (ANZCA) 2021 Conference</cite></p></div></article>
+<article class="cv-work"><p class="dates">Proceedings paper · 2017</p><h3>‘Red Napoleon’: What does social media try to reinforce stereotypes</h3><div class="citation"><p class="work-meta">Le, V. T.</p>
+            <p>Proceedings of the Minority Stereotypes in Digital Culture Symposium.</p></div></article>
+<article class="cv-work"><p class="dates">Proceedings paper · 2017</p><h3>Two stories: The emergence of the Vietnamese social media</h3><div class="citation"><p class="work-meta">Le, V. T.</p>
+            <p>Proceedings of the Australian and New Zealand Communication Association (ANZCA) 2017 Conference.</p></div></article>
+<article class="cv-work"><p class="dates">Presentation · 2000</p><h3>Reevaluating the so-called Binh Dinh style in Champa’s art</h3><div class="citation"><p class="work-meta">Le, V. T.</p>
+            <p>Promotion and Reservation of Champa Cultural Heritage. Cultural and Arts Studies Journal and People’s Committee of Ninh Thuan Province, Thap Cham, Ninh Thuan, Vietnam.</p></div></article>
+<article class="cv-work"><p class="dates">Presentation · 1997</p><h3>Champa pottery in Binh Dinh in the 11th-14th Century</h3><div class="citation"><p class="work-meta">Le, V. T.</p>
+            <p>Vietnamese Ceramics. Directorate for Standards, Metrology and Quality and the Institute of Fine Arts of Vietnamese University of Fine Arts, Hanoi, Vietnam.</p></div></article></section>
+<section class="cv-section"><h2>Awards and Scholarships</h2>
+<ul class="cv-list"><li>Edith Cowan University Higher Degree by Research Scholarship (2017-2019).</li><li>Australian Development Scholarship, awarded by the Australian Agency for International Development to undertake a master’s degree in Australia (2012-2014).</li><li>Vietnamese Government Project 165 Grant for English-language study in Canada, under the national capacity-building programme for public officials (2010).</li><li>Binh Dinh Provincial Journalism Awards: A Prize (2003); B Prize (2009); and C Prize (2006, 2007, 2014 and 2015).</li><li>Certificates of Merit awarded by the People’s Committee of Binh Dinh Province (2007, 2008, 2009 and 2011).</li></ul></section>
+<section class="cv-section"><h2>Professional Memberships</h2>
+<ul class="cv-list"><li>European Communication Research and Education Association (ECREA), 2021</li><li>Australian and New Zealand Communication Association (ANZCA), 2021</li><li>Golden Key International Honour Society, 2020 – now</li><li>Vietnam Journalists Association, 2002 - now</li></ul></section>
+<section class="cv-section"><h2>References</h2>
+<p>Available upon request.</p></section>
+
+</main>
+<script>
+document.querySelector('.print-button').addEventListener('click', () => window.print());
+</script>
+</body>
+</html>
